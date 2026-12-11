@@ -1,4 +1,8 @@
-Project One: Analyze customer purchase volume, monthly seasonality, category-wise revenue, and discount sensitivity using Python (Pandas/Seaborn) or Excel. Formulate at least 5 executive takeaways.
+Project One:Exploratory Data Analysis (EDA) on Superstore Retail Sales
+
+
+
+Analyze customer purchase volume, monthly seasonality, category-wise revenue, and discount sensitivity using Python (Pandas/Seaborn) or Excel. Formulate at least 5 executive takeaways.
 # Exploratory Data Analysis: Superstore Retail Sales
 
 **Objective:** profile and clean the Superstore sales data, then identify what drives revenue and profit across customers, time, product categories and discount levels. The notebook ends with executive takeaways.
