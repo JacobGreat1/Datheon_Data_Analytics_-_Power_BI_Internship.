@@ -1,4 +1,5 @@
-Project One:Exploratory Data Analysis (EDA) on Superstore Retail Sales
+Project 1 Objective:
+Exploratory Data Analysis (EDA) on Superstore Retail Sales
 
 
 
