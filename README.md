@@ -13,6 +13,9 @@ Analyze customer purchase volume, monthly seasonality, category-wise revenue, an
 3. Which categories, regions and segments drive revenue and, more importantly, *profit*?
 4. At what discount level does profit turn negative?
 
+Dataset Used: 
+
+
 **Notebook map:
 ** 1 Setup and load 
 · 2 Data quality 
